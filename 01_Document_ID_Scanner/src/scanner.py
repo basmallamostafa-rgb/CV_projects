@@ -1,116 +1,45 @@
-import argparse
 from pathlib import Path
-
 import cv2
 import numpy as np
 
-
-def order_points(points: np.ndarray) -> np.ndarray:
-    """Return four points in top-left, top-right, bottom-right, bottom-left order."""
-    rect = np.zeros((4, 2), dtype="float32")
-    s = points.sum(axis=1)
-    diff = np.diff(points, axis=1).reshape(-1)
-    rect[0] = points[np.argmin(s)]
-    rect[2] = points[np.argmax(s)]
-    rect[1] = points[np.argmin(diff)]
-    rect[3] = points[np.argmax(diff)]
+def order_points(points):
+    rect=np.zeros((4,2),dtype="float32")
+    s=points.sum(axis=1); d=np.diff(points,axis=1).reshape(-1)
+    rect[0]=points[np.argmin(s)]; rect[2]=points[np.argmax(s)]
+    rect[1]=points[np.argmin(d)]; rect[3]=points[np.argmax(d)]
     return rect
 
+def four_point_transform(image, points):
+    rect=order_points(points.astype("float32"))
+    tl,tr,br,bl=rect
+    w=int(max(np.linalg.norm(br-bl),np.linalg.norm(tr-tl)))
+    h=int(max(np.linalg.norm(tr-br),np.linalg.norm(tl-bl)))
+    if w<2 or h<2: raise ValueError("Invalid document corners")
+    dst=np.array([[0,0],[w-1,0],[w-1,h-1],[0,h-1]],dtype="float32")
+    return cv2.warpPerspective(image,cv2.getPerspectiveTransform(rect,dst),(w,h))
 
-def four_point_transform(image: np.ndarray, points: np.ndarray) -> np.ndarray:
-    rect = order_points(points.astype("float32"))
-    tl, tr, br, bl = rect
-
-    width_a = np.linalg.norm(br - bl)
-    width_b = np.linalg.norm(tr - tl)
-    max_width = max(int(width_a), int(width_b))
-
-    height_a = np.linalg.norm(tr - br)
-    height_b = np.linalg.norm(tl - bl)
-    max_height = max(int(height_a), int(height_b))
-
-    if max_width < 2 or max_height < 2:
-        raise ValueError("Detected page corners are too close together.")
-
-    destination = np.array([
-        [0, 0],
-        [max_width - 1, 0],
-        [max_width - 1, max_height - 1],
-        [0, max_height - 1],
-    ], dtype="float32")
-
-    matrix = cv2.getPerspectiveTransform(rect, destination)
-    return cv2.warpPerspective(image, matrix, (max_width, max_height))
-
-
-def find_document_contour(image: np.ndarray):
-    ratio = image.shape[0] / 500.0
-    resized = cv2.resize(image, (int(image.shape[1] / ratio), 500))
-    gray = cv2.cvtColor(resized, cv2.COLOR_BGR2GRAY)
-    blurred = cv2.GaussianBlur(gray, (5, 5), 0)
-    edges = cv2.Canny(blurred, 75, 200)
-
-    contours, _ = cv2.findContours(
-        edges.copy(), cv2.RETR_LIST, cv2.CHAIN_APPROX_SIMPLE
-    )
-    contours = sorted(contours, key=cv2.contourArea, reverse=True)[:10]
-
-    for contour in contours:
-        perimeter = cv2.arcLength(contour, True)
-        approx = cv2.approxPolyDP(contour, 0.02 * perimeter, True)
-        if len(approx) == 4 and cv2.contourArea(approx) > 1000:
-            return approx.reshape(4, 2).astype("float32") * ratio, edges
-
-    return None, edges
-
-
-def scan_document(image: np.ndarray):
-    corners, edges = find_document_contour(image)
+def scan_document(image):
+    h,w=image.shape[:2]; scale=700.0/max(h,w)
+    small=cv2.resize(image,(int(w*scale),int(h*scale)))
+    gray=cv2.cvtColor(small,cv2.COLOR_BGR2GRAY)
+    edges=cv2.Canny(cv2.GaussianBlur(gray,(5,5),0),60,180)
+    contours,_=cv2.findContours(edges,cv2.RETR_LIST,cv2.CHAIN_APPROX_SIMPLE)
+    corners=None
+    for c in sorted(contours,key=cv2.contourArea,reverse=True)[:15]:
+        peri=cv2.arcLength(c,True); approx=cv2.approxPolyDP(c,.02*peri,True)
+        if len(approx)==4 and cv2.contourArea(approx)>.08*small.shape[0]*small.shape[1]:
+            corners=approx.reshape(4,2).astype("float32")/scale; break
     if corners is None:
-        raise RuntimeError(
-            "Could not detect a four-corner document. Try a clearer photo "
-            "with the whole page visible and strong contrast from the background."
-        )
+        raise RuntimeError("Document not found. Show all four corners against a contrasting background.")
+    warped=four_point_transform(image,corners)
+    gray_w=cv2.cvtColor(warped,cv2.COLOR_BGR2GRAY)
+    scanned=cv2.adaptiveThreshold(cv2.GaussianBlur(gray_w,(5,5),0),255,
+        cv2.ADAPTIVE_THRESH_GAUSSIAN_C,cv2.THRESH_BINARY,21,10)
+    preview=image.copy(); cv2.polylines(preview,[corners.astype("int32")],True,(0,220,0),4)
+    return {"edges":edges,"detected_corners":preview,
+            "perspective_corrected":warped,"scanned":scanned}
 
-    warped = four_point_transform(image, corners)
-    gray = cv2.cvtColor(warped, cv2.COLOR_BGR2GRAY)
-    scanned = cv2.adaptiveThreshold(
-        cv2.GaussianBlur(gray, (5, 5), 0),
-        255,
-        cv2.ADAPTIVE_THRESH_GAUSSIAN_C,
-        cv2.THRESH_BINARY,
-        21,
-        10,
-    )
-    return warped, scanned, edges, corners
-
-
-def main():
-    parser = argparse.ArgumentParser(description="Automatic document scanner")
-    parser.add_argument("--input", required=True, help="Path to input document photo")
-    parser.add_argument("--output", default="results", help="Output directory")
-    args = parser.parse_args()
-
-    input_path = Path(args.input)
-    output_dir = Path(args.output)
-    output_dir.mkdir(parents=True, exist_ok=True)
-
-    image = cv2.imread(str(input_path))
-    if image is None:
-        raise FileNotFoundError(f"Could not read image: {input_path}")
-
-    warped, scanned, edges, corners = scan_document(image)
-
-    cv2.imwrite(str(output_dir / "edges.png"), edges)
-    cv2.imwrite(str(output_dir / "perspective_corrected.png"), warped)
-    cv2.imwrite(str(output_dir / "scanned.png"), scanned)
-
-    preview = image.copy()
-    cv2.polylines(preview, [corners.astype("int32")], True, (0, 255, 0), 3)
-    cv2.imwrite(str(output_dir / "detected_corners.png"), preview)
-
-    print(f"Done. Results saved in: {output_dir.resolve()}")
-
-
-if __name__ == "__main__":
-    main()
+def save_results(results, folder="results"):
+    out=Path(folder); out.mkdir(parents=True,exist_ok=True)
+    for name,img in results.items(): cv2.imwrite(str(out/f"{name}.png"),img)
+    return out
