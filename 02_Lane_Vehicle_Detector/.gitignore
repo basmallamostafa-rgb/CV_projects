@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.env/
+
+# IDE
+.vscode/
+
+# Generated output
+output/
+
+# Input videos
+*.mp4
+*.avi
+*.mov
