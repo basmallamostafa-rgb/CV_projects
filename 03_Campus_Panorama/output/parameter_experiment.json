@@ -1,0 +1,200 @@
+[
+  {
+    "ratio": 0.7,
+    "ransac_px": 3.0,
+    "pairs": [
+      {
+        "method": "ORB",
+        "good_matches": 290,
+        "ransac_inliers": 283,
+        "inlier_ratio": 0.9759,
+        "ratio_threshold": 0.7,
+        "ransac_threshold_px": 3.0
+      },
+      {
+        "method": "ORB",
+        "good_matches": 234,
+        "ransac_inliers": 227,
+        "inlier_ratio": 0.9701,
+        "ratio_threshold": 0.7,
+        "ransac_threshold_px": 3.0
+      }
+    ]
+  },
+  {
+    "ratio": 0.7,
+    "ransac_px": 5.0,
+    "pairs": [
+      {
+        "method": "ORB",
+        "good_matches": 290,
+        "ransac_inliers": 286,
+        "inlier_ratio": 0.9862,
+        "ratio_threshold": 0.7,
+        "ransac_threshold_px": 5.0
+      },
+      {
+        "method": "ORB",
+        "good_matches": 234,
+        "ransac_inliers": 229,
+        "inlier_ratio": 0.9786,
+        "ratio_threshold": 0.7,
+        "ransac_threshold_px": 5.0
+      }
+    ]
+  },
+  {
+    "ratio": 0.7,
+    "ransac_px": 8.0,
+    "pairs": [
+      {
+        "method": "ORB",
+        "good_matches": 290,
+        "ransac_inliers": 286,
+        "inlier_ratio": 0.9862,
+        "ratio_threshold": 0.7,
+        "ransac_threshold_px": 8.0
+      },
+      {
+        "method": "ORB",
+        "good_matches": 234,
+        "ransac_inliers": 229,
+        "inlier_ratio": 0.9786,
+        "ratio_threshold": 0.7,
+        "ransac_threshold_px": 8.0
+      }
+    ]
+  },
+  {
+    "ratio": 0.75,
+    "ransac_px": 3.0,
+    "pairs": [
+      {
+        "method": "ORB",
+        "good_matches": 311,
+        "ransac_inliers": 299,
+        "inlier_ratio": 0.9614,
+        "ratio_threshold": 0.75,
+        "ransac_threshold_px": 3.0
+      },
+      {
+        "method": "ORB",
+        "good_matches": 255,
+        "ransac_inliers": 236,
+        "inlier_ratio": 0.9255,
+        "ratio_threshold": 0.75,
+        "ransac_threshold_px": 3.0
+      }
+    ]
+  },
+  {
+    "ratio": 0.75,
+    "ransac_px": 5.0,
+    "pairs": [
+      {
+        "method": "ORB",
+        "good_matches": 311,
+        "ransac_inliers": 303,
+        "inlier_ratio": 0.9743,
+        "ratio_threshold": 0.75,
+        "ransac_threshold_px": 5.0
+      },
+      {
+        "method": "ORB",
+        "good_matches": 255,
+        "ransac_inliers": 241,
+        "inlier_ratio": 0.9451,
+        "ratio_threshold": 0.75,
+        "ransac_threshold_px": 5.0
+      }
+    ]
+  },
+  {
+    "ratio": 0.75,
+    "ransac_px": 8.0,
+    "pairs": [
+      {
+        "method": "ORB",
+        "good_matches": 311,
+        "ransac_inliers": 303,
+        "inlier_ratio": 0.9743,
+        "ratio_threshold": 0.75,
+        "ransac_threshold_px": 8.0
+      },
+      {
+        "method": "ORB",
+        "good_matches": 255,
+        "ransac_inliers": 241,
+        "inlier_ratio": 0.9451,
+        "ratio_threshold": 0.75,
+        "ransac_threshold_px": 8.0
+      }
+    ]
+  },
+  {
+    "ratio": 0.85,
+    "ransac_px": 3.0,
+    "pairs": [
+      {
+        "method": "ORB",
+        "good_matches": 421,
+        "ransac_inliers": 321,
+        "inlier_ratio": 0.7625,
+        "ratio_threshold": 0.85,
+        "ransac_threshold_px": 3.0
+      },
+      {
+        "method": "ORB",
+        "good_matches": 384,
+        "ransac_inliers": 258,
+        "inlier_ratio": 0.6719,
+        "ratio_threshold": 0.85,
+        "ransac_threshold_px": 3.0
+      }
+    ]
+  },
+  {
+    "ratio": 0.85,
+    "ransac_px": 5.0,
+    "pairs": [
+      {
+        "method": "ORB",
+        "good_matches": 421,
+        "ransac_inliers": 334,
+        "inlier_ratio": 0.7933,
+        "ratio_threshold": 0.85,
+        "ransac_threshold_px": 5.0
+      },
+      {
+        "method": "ORB",
+        "good_matches": 384,
+        "ransac_inliers": 265,
+        "inlier_ratio": 0.6901,
+        "ratio_threshold": 0.85,
+        "ransac_threshold_px": 5.0
+      }
+    ]
+  },
+  {
+    "ratio": 0.85,
+    "ransac_px": 8.0,
+    "pairs": [
+      {
+        "method": "ORB",
+        "good_matches": 421,
+        "ransac_inliers": 337,
+        "inlier_ratio": 0.8005,
+        "ratio_threshold": 0.85,
+        "ransac_threshold_px": 8.0
+      },
+      {
+        "method": "ORB",
+        "good_matches": 384,
+        "ransac_inliers": 266,
+        "inlier_ratio": 0.6927,
+        "ratio_threshold": 0.85,
+        "ransac_threshold_px": 8.0
+      }
+    ]
+  }
+]
