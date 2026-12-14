@@ -1,0 +1,37 @@
+[
+  {
+    "threshold_ratio": 0.22,
+    "answered": 80,
+    "multiple_marks": 119,
+    "blank": 1,
+    "low_confidence": 0
+  },
+  {
+    "threshold_ratio": 0.27,
+    "answered": 111,
+    "multiple_marks": 87,
+    "blank": 1,
+    "low_confidence": 1
+  },
+  {
+    "threshold_ratio": 0.32,
+    "answered": 160,
+    "multiple_marks": 2,
+    "blank": 11,
+    "low_confidence": 27
+  },
+  {
+    "threshold_ratio": 0.37,
+    "answered": 160,
+    "multiple_marks": 2,
+    "blank": 27,
+    "low_confidence": 11
+  },
+  {
+    "threshold_ratio": 0.42,
+    "answered": 156,
+    "multiple_marks": 2,
+    "blank": 42,
+    "low_confidence": 0
+  }
+]

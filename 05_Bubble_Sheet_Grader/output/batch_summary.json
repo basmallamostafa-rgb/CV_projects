@@ -1,0 +1,106 @@
+{
+  "sheets_processed": 10,
+  "mean_score": 24.0,
+  "item_analysis": {
+    "1": {
+      "valid_responses": 10,
+      "correct": 3,
+      "facility": 0.3
+    },
+    "2": {
+      "valid_responses": 10,
+      "correct": 4,
+      "facility": 0.4
+    },
+    "3": {
+      "valid_responses": 10,
+      "correct": 6,
+      "facility": 0.6
+    },
+    "4": {
+      "valid_responses": 10,
+      "correct": 1,
+      "facility": 0.1
+    },
+    "5": {
+      "valid_responses": 9,
+      "correct": 1,
+      "facility": 0.111
+    },
+    "6": {
+      "valid_responses": 10,
+      "correct": 2,
+      "facility": 0.2
+    },
+    "7": {
+      "valid_responses": 9,
+      "correct": 3,
+      "facility": 0.333
+    },
+    "8": {
+      "valid_responses": 10,
+      "correct": 1,
+      "facility": 0.1
+    },
+    "9": {
+      "valid_responses": 10,
+      "correct": 3,
+      "facility": 0.3
+    },
+    "10": {
+      "valid_responses": 10,
+      "correct": 3,
+      "facility": 0.3
+    },
+    "11": {
+      "valid_responses": 10,
+      "correct": 3,
+      "facility": 0.3
+    },
+    "12": {
+      "valid_responses": 10,
+      "correct": 3,
+      "facility": 0.3
+    },
+    "13": {
+      "valid_responses": 9,
+      "correct": 3,
+      "facility": 0.333
+    },
+    "14": {
+      "valid_responses": 10,
+      "correct": 3,
+      "facility": 0.3
+    },
+    "15": {
+      "valid_responses": 10,
+      "correct": 3,
+      "facility": 0.3
+    },
+    "16": {
+      "valid_responses": 9,
+      "correct": 4,
+      "facility": 0.444
+    },
+    "17": {
+      "valid_responses": 4,
+      "correct": 2,
+      "facility": 0.5
+    },
+    "18": {
+      "valid_responses": 0,
+      "correct": 0,
+      "facility": null
+    },
+    "19": {
+      "valid_responses": 0,
+      "correct": 0,
+      "facility": null
+    },
+    "20": {
+      "valid_responses": 0,
+      "correct": 0,
+      "facility": null
+    }
+  }
+}
