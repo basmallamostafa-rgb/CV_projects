@@ -1,0 +1,9 @@
+{
+  "reference_diameter_px": null,
+  "denominations": [
+    {"label": "25 piastres", "value_egp": 0.25, "diameter_mm": null, "tolerance_mm": 1.0},
+    {"label": "50 piastres", "value_egp": 0.50, "diameter_mm": null, "tolerance_mm": 1.0},
+    {"label": "1 EGP", "value_egp": 1.00, "diameter_mm": null, "tolerance_mm": 1.0},
+    {"label": "2 EGP", "value_egp": 2.00, "diameter_mm": null, "tolerance_mm": 1.0}
+  ]
+}

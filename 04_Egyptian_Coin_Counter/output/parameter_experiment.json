@@ -1,0 +1,279 @@
+{
+  "experiment": "Hough param2 sensitivity after image resizing and Gaussian smoothing",
+  "results": [
+    {
+      "hough_param2": 40,
+      "detected_circle_count": 12,
+      "centers_and_radii_px": [
+        [
+          416,
+          1050,
+          376
+        ],
+        [
+          579,
+          404,
+          347
+        ],
+        [
+          1074,
+          1324,
+          323
+        ],
+        [
+          1263,
+          636,
+          357
+        ],
+        [
+          794,
+          875,
+          219
+        ],
+        [
+          554,
+          1212,
+          223
+        ],
+        [
+          625,
+          1005,
+          154
+        ],
+        [
+          276,
+          875,
+          150
+        ],
+        [
+          660,
+          611,
+          258
+        ],
+        [
+          497,
+          831,
+          132
+        ],
+        [
+          1101,
+          802,
+          136
+        ],
+        [
+          412,
+          603,
+          211
+        ]
+      ]
+    },
+    {
+      "hough_param2": 45,
+      "detected_circle_count": 10,
+      "centers_and_radii_px": [
+        [
+          416,
+          1050,
+          376
+        ],
+        [
+          579,
+          404,
+          347
+        ],
+        [
+          1074,
+          1324,
+          323
+        ],
+        [
+          1263,
+          636,
+          357
+        ],
+        [
+          569,
+          1196,
+          199
+        ],
+        [
+          615,
+          977,
+          154
+        ],
+        [
+          660,
+          611,
+          258
+        ],
+        [
+          833,
+          904,
+          234
+        ],
+        [
+          347,
+          845,
+          217
+        ],
+        [
+          1038,
+          668,
+          201
+        ]
+      ]
+    },
+    {
+      "hough_param2": 50,
+      "detected_circle_count": 7,
+      "centers_and_radii_px": [
+        [
+          416,
+          1050,
+          376
+        ],
+        [
+          579,
+          404,
+          347
+        ],
+        [
+          1074,
+          1324,
+          323
+        ],
+        [
+          1263,
+          636,
+          357
+        ],
+        [
+          569,
+          1196,
+          199
+        ],
+        [
+          833,
+          904,
+          234
+        ],
+        [
+          619,
+          960,
+          152
+        ]
+      ]
+    },
+    {
+      "hough_param2": 55,
+      "detected_circle_count": 5,
+      "centers_and_radii_px": [
+        [
+          416,
+          1050,
+          376
+        ],
+        [
+          579,
+          404,
+          347
+        ],
+        [
+          1074,
+          1324,
+          323
+        ],
+        [
+          1263,
+          636,
+          357
+        ],
+        [
+          619,
+          960,
+          152
+        ]
+      ]
+    },
+    {
+      "hough_param2": 60,
+      "detected_circle_count": 4,
+      "centers_and_radii_px": [
+        [
+          416,
+          1050,
+          376
+        ],
+        [
+          579,
+          404,
+          347
+        ],
+        [
+          1074,
+          1324,
+          323
+        ],
+        [
+          1263,
+          636,
+          357
+        ]
+      ]
+    },
+    {
+      "hough_param2": 65,
+      "detected_circle_count": 4,
+      "centers_and_radii_px": [
+        [
+          416,
+          1050,
+          376
+        ],
+        [
+          579,
+          404,
+          347
+        ],
+        [
+          1074,
+          1324,
+          323
+        ],
+        [
+          1263,
+          636,
+          357
+        ]
+      ]
+    },
+    {
+      "hough_param2": 70,
+      "detected_circle_count": 4,
+      "centers_and_radii_px": [
+        [
+          416,
+          1050,
+          376
+        ],
+        [
+          579,
+          404,
+          347
+        ],
+        [
+          1074,
+          1324,
+          323
+        ],
+        [
+          1263,
+          636,
+          357
+        ]
+      ]
+    }
+  ],
+  "selected_threshold": 60,
+  "interpretation": "Threshold 60 produced four stable outer-circle candidates on this sample image. Confirm visually; this is a detection-count observation, not a measured accuracy score."
+}

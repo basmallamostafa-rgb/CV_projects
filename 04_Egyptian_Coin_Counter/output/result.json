@@ -1,0 +1,55 @@
+{
+  "image": "data/egyptian_coins_sample.webp",
+  "detection_method": "Gaussian smoothing + HoughCircles",
+  "detected_coins": 4,
+  "counts_by_label": {
+    "Detected - not calibrated": 4
+  },
+  "classified_coins": 0,
+  "unclassified_coins": 4,
+  "estimated_total_egp": null,
+  "calibration_used": false,
+  "coins": [
+    {
+      "center": [
+        416,
+        1050
+      ],
+      "radius_px": 376,
+      "value_egp": null,
+      "label": "Detected - not calibrated",
+      "diameter_mm": null
+    },
+    {
+      "center": [
+        1263,
+        636
+      ],
+      "radius_px": 357,
+      "value_egp": null,
+      "label": "Detected - not calibrated",
+      "diameter_mm": null
+    },
+    {
+      "center": [
+        579,
+        404
+      ],
+      "radius_px": 347,
+      "value_egp": null,
+      "label": "Detected - not calibrated",
+      "diameter_mm": null
+    },
+    {
+      "center": [
+        1074,
+        1324
+      ],
+      "radius_px": 323,
+      "value_egp": null,
+      "label": "Detected - not calibrated",
+      "diameter_mm": null
+    }
+  ],
+  "note": "Detection is reported separately from denomination classification. Add a measured reference and verified coin profiles to calculate EGP."
+}
