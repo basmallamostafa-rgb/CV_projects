@@ -1,0 +1,17 @@
+[
+  {
+    "method": "edges",
+    "line_pixels": 10073,
+    "hough_segments": 60
+  },
+  {
+    "method": "color",
+    "line_pixels": 27047,
+    "hough_segments": 97
+  },
+  {
+    "method": "combined",
+    "line_pixels": 16229,
+    "hough_segments": 94
+  }
+]

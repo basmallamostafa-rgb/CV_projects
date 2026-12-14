@@ -1,0 +1,9 @@
+{
+  "input": "data/demo_court_synthetic.jpg",
+  "method": "combined",
+  "hough_segments": 94,
+  "topdown_size": [
+    900,
+    600
+  ]
+}
