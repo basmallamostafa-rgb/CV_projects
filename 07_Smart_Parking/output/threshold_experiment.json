@@ -1,0 +1,37 @@
+[
+  {
+    "threshold": 0.06,
+    "frames_processed": 220,
+    "parking_bays": 4,
+    "temporal_window": 15,
+    "mean_occupancy_rate": 0.2534
+  },
+  {
+    "threshold": 0.1,
+    "frames_processed": 220,
+    "parking_bays": 4,
+    "temporal_window": 15,
+    "mean_occupancy_rate": 0.2534
+  },
+  {
+    "threshold": 0.12,
+    "frames_processed": 220,
+    "parking_bays": 4,
+    "temporal_window": 15,
+    "mean_occupancy_rate": 0.2534
+  },
+  {
+    "threshold": 0.16,
+    "frames_processed": 220,
+    "parking_bays": 4,
+    "temporal_window": 15,
+    "mean_occupancy_rate": 0.2534
+  },
+  {
+    "threshold": 0.2,
+    "frames_processed": 220,
+    "parking_bays": 4,
+    "temporal_window": 15,
+    "mean_occupancy_rate": 0.2534
+  }
+]

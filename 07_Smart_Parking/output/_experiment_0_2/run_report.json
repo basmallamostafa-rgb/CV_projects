@@ -1,0 +1,7 @@
+{
+  "frames_processed": 220,
+  "parking_bays": 4,
+  "threshold": 0.2,
+  "temporal_window": 15,
+  "mean_occupancy_rate": 0.2534
+}
