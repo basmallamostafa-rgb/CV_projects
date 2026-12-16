@@ -1,0 +1,4 @@
+{
+  "reference_object": {"known_width_mm": 50.0, "pixel_width": 300.0},
+  "produce_roi": [210, 110, 390, 390]
+}

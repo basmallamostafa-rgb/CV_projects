@@ -1,0 +1,12 @@
+[
+  {
+    "method": "otsu",
+    "iou_vs_synthetic_ground_truth": 0.991,
+    "equivalent_diameter_mm": 52.36
+  },
+  {
+    "method": "grabcut",
+    "iou_vs_synthetic_ground_truth": 0.9996,
+    "equivalent_diameter_mm": 52.58
+  }
+]

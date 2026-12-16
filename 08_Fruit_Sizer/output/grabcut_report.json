@@ -1,0 +1,19 @@
+{
+  "image": "sample_tomato.png",
+  "method": "grabcut",
+  "pixels_per_mm": 6.0,
+  "measurement": {
+    "bbox_px": [
+      259,
+      140,
+      293,
+      341
+    ],
+    "width_mm": 48.83,
+    "height_mm": 56.83,
+    "area_mm2": 2171.69,
+    "equivalent_diameter_mm": 52.58
+  },
+  "color_group": "Red-dominant",
+  "note": "Measurements assume the reference and produce lie on the same plane."
+}
