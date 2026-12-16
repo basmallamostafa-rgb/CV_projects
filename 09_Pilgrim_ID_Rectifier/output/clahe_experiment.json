@@ -1,0 +1,14 @@
+[
+  {
+    "clip_limit": 1.5,
+    "gray_std": 39.06
+  },
+  {
+    "clip_limit": 2.5,
+    "gray_std": 38.704
+  },
+  {
+    "clip_limit": 4.0,
+    "gray_std": 38.311
+  }
+]

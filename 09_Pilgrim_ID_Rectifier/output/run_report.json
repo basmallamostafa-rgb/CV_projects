@@ -1,0 +1,44 @@
+{
+  "input": "data/samples/sample_harsh_lighting.jpg",
+  "detected_corners": [
+    [
+      189.0,
+      119.0
+    ],
+    [
+      1041.0,
+      64.0
+    ],
+    [
+      1101.0,
+      651.0
+    ],
+    [
+      129.0,
+      711.0
+    ]
+  ],
+  "white_balance_gains": [
+    1.0812692642211914,
+    0.9856066703796387,
+    0.9429003000259399
+  ],
+  "output_size": [
+    973,
+    595
+  ],
+  "clahe_experiment": [
+    {
+      "clip_limit": 1.5,
+      "gray_std": 39.06
+    },
+    {
+      "clip_limit": 2.5,
+      "gray_std": 38.704
+    },
+    {
+      "clip_limit": 4.0,
+      "gray_std": 38.311
+    }
+  ]
+}

@@ -1,16 +1,36 @@
-# Pilgrim ID & Luggage-Tag Rectifier
+# 09 — Pilgrim ID & Luggage-Tag Rectifier
 
-**Status:** Planned
+## Overview
+A classical computer-vision pipeline that detects a document/tag quadrilateral, rectifies perspective with a homography, corrects global color cast, and improves local contrast with CLAHE. The bundled sample is synthetic and contains fictional text; it is not a real pilgrim ID.
 
-## Goal
-Homography rectification, white balance, CLAHE, optional OCR.
+## Pipeline
+1. Gaussian blur + Canny edges + contour approximation to detect four document corners.
+2. Perspective rectification using `getPerspectiveTransform` and `warpPerspective`.
+3. Gray-world white balance to reduce channel color cast.
+4. LAB-space CLAHE to improve local luminance contrast.
 
-## Planned contents
-- `src/` — implementation
-- `data/` — dataset instructions (large datasets will not be committed)
-- `results/` — representative outputs
-- `requirements.txt` — project dependencies
-- `README.md` — setup, usage, methodology, and evaluation
+## My Improvements
+- **Gray-world white balance:** estimates per-channel gains from image means to compensate for color cast before contrast enhancement.
+- **CLAHE parameter experiment:** compares clip limits 1.5, 2.5, and 4.0 using grayscale standard deviation as a simple contrast proxy. This is not an OCR accuracy metric.
+- **Intermediate outputs:** saves rectified, white-balanced, and enhanced stages separately to make the effect inspectable.
+- **Configurable input and enhancement:** `--input` and clip-limit parameter make the pipeline reusable.
 
-## Development note
-This project will be implemented and tested in stages. Results and performance metrics will be added only after running experiments.
+## Run
+```powershell
+pip install -r requirements.txt
+python main.py
+python main.py --experiments
+```
+Alternative image:
+```powershell
+python main.py --input data/samples/your_tag.jpg --experiments
+```
+
+## Outputs
+- `output/rectified.jpg` — perspective-corrected document.
+- `output/balanced.jpg` — after white balance.
+- `output/enhanced.jpg` — final CLAHE-enhanced result.
+- `output/run_report.json` and `output/clahe_experiment.json` — detected corners, gains, and experiment measurements.
+
+## Limitations
+The sample test is synthetic. Automatic corner detection may fail when document edges are occluded, low contrast, or outside the frame; the current pipeline does not guarantee OCR readability. The catalog stretch goal is OCR with character-accuracy reporting; OCR is not included in this baseline. Test on real, non-sensitive sample tags before making deployment claims. Avoid using real identity documents or personal data in a public repository.
