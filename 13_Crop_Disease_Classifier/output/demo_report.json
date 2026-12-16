@@ -1,0 +1,16 @@
+{
+  "mode": "synthetic_smoke_test",
+  "warning": "Synthetic illustration only; not a real-world disease diagnosis or accuracy evaluation.",
+  "predicted_demo_class": "leaf_spot",
+  "classes": [
+    "healthy",
+    "leaf_spot",
+    "powdery_mildew"
+  ],
+  "creative_features": [
+    "HSV color histogram",
+    "grayscale texture statistics",
+    "Laplacian sharpness",
+    "Canny edge density"
+  ]
+}
