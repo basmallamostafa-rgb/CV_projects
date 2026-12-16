@@ -1,0 +1,7 @@
+{
+  "predicted_character": "ث",
+  "reference_sample": "char_3.png",
+  "method": "nearest binary template",
+  "distance": 0.0,
+  "note": "Tiny synthetic demo only; not a trained OCR model."
+}
