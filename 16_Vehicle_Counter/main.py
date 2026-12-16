@@ -1,2 +1,2 @@
-from src.vehicle_counter import main
-if __name__=='__main__': main()
+from src.vehicle_counter import run_demo
+if __name__=='__main__': run_demo()
