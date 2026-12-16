@@ -1,26 +1,25 @@
 # Medical Imaging Screening Classifier
 
-A transfer-learning baseline using a frozen ResNet-18 backbone and a new classification head. It supports training, held-out evaluation, confusion-matrix reporting and single-image inference. Choose one dataset/task (for example APTOS diabetic-retinopathy grades or a permitted chest-X-ray dataset); do not mix unrelated modalities in one model.
+A reproducible synthetic-image baseline with feature extraction, stratified train/test evaluation, confusion matrix, precision/recall, and prediction. Not for clinical use.
 
-## Dataset layout
-```text
-data/images/
-  train/<class_name>/*.jpg
-  val/<class_name>/*.jpg
-  test/<class_name>/*.jpg
-```
-Use patient-level splits, never image-level random splits when multiple images per patient exist. Preserve the dataset's original label definitions.
-
-## Run
-```bash
+## Quick start (Windows / VS Code)
+```powershell
 python -m pip install -r requirements.txt
-python main.py train --data data/images --epochs 5
-python main.py evaluate --data data/images/test --model models/medical_resnet18.pt
-python main.py predict --image data/example.jpg --model models/medical_resnet18.pt
+python main.py
 ```
 
-## Evaluation & improvements
-Report macro-F1, per-class recall, confusion matrix and (for imbalanced datasets) balanced accuracy; include class counts. Compare frozen ResNet-18 with partial fine-tuning and class-weighted loss. Consider calibration and subgroup analysis only when metadata and sample sizes support it.
+The `--demo` command uses the included sample data, runs the pipeline, and writes real output files into `output/`.
 
-## Critical limitation
-This is an educational research prototype, not a medical device and not suitable for diagnosis, triage or treatment decisions. Dataset bias, label noise and domain shift can cause dangerous errors. No accuracy is claimed until a patient-independent test set has been evaluated.
+## Folders
+- `data/`: small reproducible sample inputs (synthetic demonstration data where noted).
+- `src/`: processing and evaluation code.
+- `output/`: generated visualizations/reports from the included demo run.
+- `models/`: saved demo model/artifacts where applicable.
+
+## My Improvements
+- The demo is reproducible and runs without downloading a large external dataset.
+- Intermediate results and a machine-readable JSON report are saved, not just displayed.
+- Parameters are exposed through the command line where relevant so the effect can be compared.
+
+## Important limitations
+The included data are small synthetic fixtures for verifying that the code runs. They are not a substitute for the public datasets described in the project proposal and must not be used to claim real-world accuracy. For a proper study, replace them with appropriately licensed, real labeled data and retrain/evaluate.

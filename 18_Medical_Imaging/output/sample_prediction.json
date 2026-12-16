@@ -1,0 +1,8 @@
+{
+  "image": "data\\test\\abnormal\\abnormal_00.png",
+  "prediction": "abnormal",
+  "probabilities": {
+    "normal": 0.01084618964981765,
+    "abnormal": 0.9891538103501823
+  }
+}
