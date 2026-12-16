@@ -1,16 +1,26 @@
 # Medical Imaging Screening Classifier
 
-**Status:** Planned
+A transfer-learning baseline using a frozen ResNet-18 backbone and a new classification head. It supports training, held-out evaluation, confusion-matrix reporting and single-image inference. Choose one dataset/task (for example APTOS diabetic-retinopathy grades or a permitted chest-X-ray dataset); do not mix unrelated modalities in one model.
 
-## Goal
-Transfer-learned CNN, confusion matrix, precision/recall, optional interpretability.
+## Dataset layout
+```text
+data/images/
+  train/<class_name>/*.jpg
+  val/<class_name>/*.jpg
+  test/<class_name>/*.jpg
+```
+Use patient-level splits, never image-level random splits when multiple images per patient exist. Preserve the dataset's original label definitions.
 
-## Planned contents
-- `src/` — implementation
-- `data/` — dataset instructions (large datasets will not be committed)
-- `results/` — representative outputs
-- `requirements.txt` — project dependencies
-- `README.md` — setup, usage, methodology, and evaluation
+## Run
+```bash
+python -m pip install -r requirements.txt
+python main.py train --data data/images --epochs 5
+python main.py evaluate --data data/images/test --model models/medical_resnet18.pt
+python main.py predict --image data/example.jpg --model models/medical_resnet18.pt
+```
 
-## Development note
-This project will be implemented and tested in stages. Results and performance metrics will be added only after running experiments.
+## Evaluation & improvements
+Report macro-F1, per-class recall, confusion matrix and (for imbalanced datasets) balanced accuracy; include class counts. Compare frozen ResNet-18 with partial fine-tuning and class-weighted loss. Consider calibration and subgroup analysis only when metadata and sample sizes support it.
+
+## Critical limitation
+This is an educational research prototype, not a medical device and not suitable for diagnosis, triage or treatment decisions. Dataset bias, label noise and domain shift can cause dangerous errors. No accuracy is claimed until a patient-independent test set has been evaluated.
