@@ -1,0 +1,7 @@
+{
+  "frames": 40,
+  "fake_like_frames": 20,
+  "video_level_vote": "REAL-LIKE",
+  "method": "blur/edge heuristic",
+  "warning": "Synthetic demonstration only; not a validated deepfake detector."
+}
