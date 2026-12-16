@@ -1,0 +1,44 @@
+[
+  {
+    "hdr_dynamic_range_ratio": 16.9105281829834,
+    "output_clipped_fraction": 0.0,
+    "output_mean_luminance": 45.79051128472222,
+    "weighting": "uniform",
+    "tone_mapping": "reinhard"
+  },
+  {
+    "hdr_dynamic_range_ratio": 16.9105281829834,
+    "output_clipped_fraction": 0.0,
+    "output_mean_luminance": 124.09284722222222,
+    "weighting": "uniform",
+    "tone_mapping": "gamma"
+  },
+  {
+    "hdr_dynamic_range_ratio": 6.620217800140381,
+    "output_clipped_fraction": 0.0,
+    "output_mean_luminance": 51.033761284722225,
+    "weighting": "triangular",
+    "tone_mapping": "reinhard"
+  },
+  {
+    "hdr_dynamic_range_ratio": 6.620217800140381,
+    "output_clipped_fraction": 0.0,
+    "output_mean_luminance": 134.32798784722223,
+    "weighting": "triangular",
+    "tone_mapping": "gamma"
+  },
+  {
+    "hdr_dynamic_range_ratio": 9.111227035522461,
+    "output_clipped_fraction": 0.0,
+    "output_mean_luminance": 50.39463975694444,
+    "weighting": "gaussian",
+    "tone_mapping": "reinhard"
+  },
+  {
+    "hdr_dynamic_range_ratio": 9.111227035522461,
+    "output_clipped_fraction": 0.0,
+    "output_mean_luminance": 132.5880217013889,
+    "weighting": "gaussian",
+    "tone_mapping": "gamma"
+  }
+]

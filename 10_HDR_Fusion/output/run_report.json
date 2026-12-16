@@ -1,0 +1,16 @@
+{
+  "exposure_bracket_ev": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "weighting": "gaussian",
+  "tone_mapping": "reinhard",
+  "metrics": {
+    "hdr_dynamic_range_ratio": 9.111227035522461,
+    "output_clipped_fraction": 0.0,
+    "output_mean_luminance": 50.39463975694444
+  }
+}
