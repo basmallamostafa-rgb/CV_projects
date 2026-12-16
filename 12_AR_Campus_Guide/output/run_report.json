@@ -1,0 +1,29 @@
+{
+  "input": "C:\\Users\\Owner\\Downloads\\12_AR_Museum_Campus_Guide\\12_AR_Museum_Campus_Guide\\12_AR_Museum_Campus_Guide\\data\\sample_scene.jpg",
+  "detected_marker_count": 2,
+  "markers": [
+    {
+      "marker_id": 0,
+      "detected": true,
+      "pose_solved": true,
+      "translation_m": [
+        -0.065,
+        0.0099,
+        0.2756
+      ],
+      "title": "MSA Campus"
+    },
+    {
+      "marker_id": 1,
+      "detected": true,
+      "pose_solved": true,
+      "translation_m": [
+        0.059,
+        0.0222,
+        0.3105
+      ],
+      "title": "Engineering Faculty"
+    }
+  ],
+  "note": "Synthetic perspective scene; use calibrated camera intrinsics for real footage."
+}
