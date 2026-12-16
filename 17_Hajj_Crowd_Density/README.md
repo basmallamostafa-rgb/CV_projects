@@ -1,19 +1,25 @@
-# Hajj / Umrah Crowd Density Estimator
+# Hajj/Umrah Crowd Density Estimator
 
-A runnable classical baseline that extracts candidate foreground/edge blobs and produces a spatial activity heatmap. On video it uses MOG2 background subtraction and tracks the proxy over time. This is a **density proxy**, not a validated people counter or safety system.
+Foreground/edge blob baseline, density heatmap, and safe/caution/overcrowded classification for elevated-view sample imagery.
 
-## Run
-```bash
+## Quick start (Windows / VS Code)
+```powershell
 python -m pip install -r requirements.txt
-python main.py --image data/elevated_crowd.jpg
-python main.py --video data/crowd_clip.mp4
+python main.py
 ```
 
-## Outputs
-Image mode writes `density_heatmap.png`, `candidate_mask.png` and `density_report.json`. Video mode writes `density_over_time.json`.
+The `--demo` command uses the included sample data, runs the pipeline, and writes real output files into `output/`.
 
-## Data and experiments
-Use an elevated-view crowd image/video or a public crowd-counting dataset such as ShanghaiTech, respecting its license. Compare `--min-area` values (40/80/140) and MOG2 thresholds. For a research-grade estimator, train a density-regression CNN on images with point annotations and evaluate MAE/RMSE against ground-truth counts; this classical proxy must not be presented as that model.
+## Folders
+- `data/`: small reproducible sample inputs (synthetic demonstration data where noted).
+- `src/`: processing and evaluation code.
+- `output/`: generated visualizations/reports from the included demo run.
+- `models/`: saved demo model/artifacts where applicable.
 
-## Safety limitation
-No safe/caution/overcrowded decision is made. Blob count is sensitive to camera motion, shadows, clothing texture and occlusion. Do not use this prototype for real crowd-control or emergency decisions.
+## My Improvements
+- The demo is reproducible and runs without downloading a large external dataset.
+- Intermediate results and a machine-readable JSON report are saved, not just displayed.
+- Parameters are exposed through the command line where relevant so the effect can be compared.
+
+## Important limitations
+The included data are small synthetic fixtures for verifying that the code runs. They are not a substitute for the public datasets described in the project proposal and must not be used to claim real-world accuracy. For a proper study, replace them with appropriately licensed, real labeled data and retrain/evaluate.

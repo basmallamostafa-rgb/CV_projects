@@ -1,0 +1,7 @@
+{
+  "candidate_blobs": 145,
+  "normalized_density": 6.293402777777778,
+  "level": "CAUTION",
+  "method": "threshold + connected components + Gaussian heatmap",
+  "warning": "Synthetic elevated-view sample; not a validated safety monitoring system."
+}
