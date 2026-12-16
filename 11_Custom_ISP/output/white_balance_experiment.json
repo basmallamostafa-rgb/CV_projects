@@ -1,0 +1,14 @@
+{
+  "experiment": "Gray-World white balance vs no adjustment",
+  "gray_world_mean_rgb": [
+    101.91,
+    101.9,
+    101.4
+  ],
+  "no_adjustment_mean_rgb": [
+    108.18,
+    113.88,
+    85.13
+  ],
+  "note": "Synthetic Bayer sample; mean RGB is descriptive, not a colour-accuracy ground-truth metric."
+}
