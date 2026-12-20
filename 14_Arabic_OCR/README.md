@@ -1,25 +1,18 @@
-# Arabic OCR Character Classifier
+# Arabic Character Preprocessing and Template-Matching Demo
 
-Arabic character preprocessing, connected-component segmentation, and a nearest-template baseline for the included synthetic character samples.
+A small OpenCV demonstration using the included synthetic Arabic-character samples. It applies Gaussian smoothing and adaptive thresholding, visualizes connected components, and compares a resized binary test image with stored templates using mean-squared pixel error.
 
-## Quick start (Windows / VS Code)
+## Run (Windows / VS Code)
 ```powershell
 python -m pip install -r requirements.txt
 python main.py --demo
 ```
-
-The `--demo` command uses the included sample data, runs the pipeline, and writes real output files into `output/`.
-
-## Folders
-- `data/`: small reproducible sample inputs (synthetic demonstration data where noted).
-- `src/`: processing and evaluation code.
-- `output/`: generated visualizations/reports from the included demo run.
-- `models/`: saved demo model/artifacts where applicable.
+The `--demo` flag is required. Outputs are written to `output/`: preprocessing image, component visualization, template-comparison image, and `prediction.json`.
 
 ## My Improvements
-- The demo is reproducible and runs without downloading a large external dataset.
-- Intermediate results and a machine-readable JSON report are saved, not just displayed.
-- Parameters are exposed through the command line where relevant so the effect can be compared.
+- The entry point now requires an explicit `--demo` option instead of silently running.
+- Intermediate processing images and a machine-readable prediction report are saved.
+- The report records the selected template, matching distance, and method.
 
-## Important limitations
-The included data are small synthetic fixtures for verifying that the code runs. They are not a substitute for the public datasets described in the project proposal and must not be used to claim real-world accuracy. For a proper study, replace them with appropriately licensed, real labeled data and retrain/evaluate.
+## Limitations
+The included samples are tiny synthetic fixtures. Connected components are visualized, but the current classifier compares the complete thresholded test image with each template; it does not classify each component separately. This is not a trained CNN and does not perform full Arabic word/line OCR. No real-world accuracy claim is made.

@@ -1,25 +1,22 @@
-# Deepfake / Face-Swap Frame Detector
+# Frame Blur/Edge Heuristic Demonstration
 
-Frame-level visual artifact baseline with video aggregation. Included media are synthetic test fixtures, not real deepfakes.
+This project currently demonstrates a simple frame-level sharpness and edge heuristic with video-level aggregation. It is **not a validated deepfake detector**.
 
-## Quick start (Windows / VS Code)
+## Run (Windows / VS Code)
 ```powershell
 python -m pip install -r requirements.txt
 python main.py --demo
 ```
 
-The `--demo` command uses the included sample data, runs the pipeline, and writes real output files into `output/`.
-
-## Folders
-- `data/`: small reproducible sample inputs (synthetic demonstration data where noted).
-- `src/`: processing and evaluation code.
-- `output/`: generated visualizations/reports from the included demo run.
-- `models/`: saved demo model/artifacts where applicable.
+## Current implementation
+- Computes Laplacian-variance and Canny-edge features for frames.
+- Produces a heuristic frame label and aggregates frame labels for a video-level demo result.
+- Saves annotated output and score/report files where supported by the included demo.
 
 ## My Improvements
-- The demo is reproducible and runs without downloading a large external dataset.
-- Intermediate results and a machine-readable JSON report are saved, not just displayed.
-- Parameters are exposed through the command line where relevant so the effect can be compared.
+- Keeps the demo reproducible with the included synthetic fixtures.
+- Exposes intermediate frame scores and an aggregate result for inspection.
+- Documents the heuristic nature of the current method to avoid presenting it as forensic evidence.
 
-## Important limitations
-The included data are small synthetic fixtures for verifying that the code runs. They are not a substitute for the public datasets described in the project proposal and must not be used to claim real-world accuracy. For a proper study, replace them with appropriately licensed, real labeled data and retrain/evaluate.
+## Limitations
+Blur and edge statistics alone cannot reliably distinguish real from manipulated media. A proper deepfake project requires face detection/cropping, a trained model using a licensed real/fake dataset, subject/video-independent evaluation, and calibrated reporting. Do not use this demo to make authenticity or forensic decisions.

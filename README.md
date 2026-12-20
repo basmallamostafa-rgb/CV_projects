@@ -1,36 +1,42 @@
 # Computer Vision Portfolio — CSE381 / CSE5635
 
-A collection of 18 standalone Computer Vision projects based on the course Capstone & Portfolio Project Catalog.
+A collection of 18 standalone Computer Vision course projects. Each project is maintained in its own folder with source code, a project-specific README, and dependencies. The repository contains a mixture of classical computer-vision implementations, interactive demos, and educational baselines.
 
-## Project tiers
-- **Tier 1 — Foundational:** Projects 01–06
-- **Tier 2 — Intermediate:** Projects 07–12
-- **Tier 3 — Advanced:** Projects 13–18
+## Project index
 
-Each project has its own folder, documentation, dependencies, implementation, and results. Large datasets and private input images should not be committed to this repository.
+| # | Project | Main topic |
+|---:|---|---|
+| 01 | [Document & ID Scanner](./01_Document_ID_Scanner/) | Document boundaries, perspective correction, image cleanup |
+| 02 | [Lane / Vehicle-Edge Detector](./02_Lane_Vehicle_Detector/) | Canny, ROI masking, Hough line detection |
+| 03 | [Campus Panorama](./03_Campus_Panorama/) | Feature matching, homography, image stitching |
+| 04 | [Egyptian Coin Counter](./04_Egyptian_Coin_Counter/) | Circle detection and calibrated size grouping |
+| 05 | [Bubble-Sheet Grader](./05_Bubble_Sheet_Grader/) | Sheet rectification, bubble detection, answer scoring |
+| 06 | [Sports Court Detector](./06_Sports_Court_Detector/) | Court-line segmentation and perspective transformation |
+| 07 | [Smart Parking](./07_Smart_Parking/) | Background subtraction and parking-bay occupancy |
+| 08 | [Fruit Sizer](./08_Fruit_Sizer/) | Image segmentation and calibrated size estimation |
+| 09 | [Pilgrim ID Rectifier](./09_Pilgrim_ID_Rectifier/) | Perspective correction, white balance, CLAHE |
+| 10 | [HDR Fusion](./10_HDR_Fusion/) | Exposure fusion and tone mapping |
+| 11 | [Custom ISP](./11_Custom_ISP/) | Bayer processing, demosaicing, white balance, gamma |
+| 12 | [AR Campus Guide](./12_AR_Campus_Guide/) | ArUco markers, pose estimation, overlays |
+| 13 | [Crop Disease Classifier](./13_Crop_Disease_Classifier/) | Classical features and transfer-learning experiment code |
+| 14 | [Arabic OCR](./14_Arabic_OCR/) | Binarization, component visualization, template baseline |
+| 15 | [Deepfake Detector](./15_Deepfake_Detector/) | Frame sharpness/edge heuristic demonstration |
+| 16 | [Vehicle Counter](./16_Vehicle_Counter/) | MOG2 foreground detection and line-crossing counts |
+| 17 | [Hajj Crowd Density](./17_Hajj_Crowd_Density/) | Blob-based density heuristic and heatmap |
+| 18 | [Medical Imaging](./18_Medical_Imaging/) | Classical feature and Logistic Regression baseline |
 
-## Projects
-01. [Automatic Document & ID Scanner](./01_Document_ID_Scanner/) — Canny edges, contour/corner detection, homography, perspective warp, adaptive threshold.
-02. [Ring-Road Lane & Vehicle-Edge Detector](./02_Lane_Vehicle_Detector/) — Grayscale and blur, Canny, trapezoidal ROI, HoughLinesP, lane separation, temporal smoothing.
-03. [Landmark & Campus Panorama Stitcher](./03_Campus_Panorama/) — SIFT/ORB feature matching, ratio test, RANSAC homography, inverse warping, blending.
-04. [Egyptian Currency Coin Counter & Sorter](./04_Egyptian_Coin_Counter/) — Gaussian blur, HoughCircles, calibrated radius bins, denomination counts and total value.
-05. [Automated Bubble-Sheet Exam Grader](./05_Bubble_Sheet_Grader/) — Sheet rectification, adaptive threshold, bubble contours, filled ratios, answer-key scoring.
-06. [Sports Court Line Detector & Top-Down Tactical View](./06_Sports_Court_Detector/) — Line segmentation, Hough detection, court-template matching, homography.
-07. [Smart Parking Occupancy Counter](./07_Smart_Parking/) — Camera calibration, bay ROIs, background modeling or edge density, temporal smoothing.
-08. [Photogrammetric Fruit & Produce Sizer](./08_Fruit_Sizer/) — Camera calibration, reference object, segmentation, real-world size estimation.
-09. [Pilgrim ID & Luggage-Tag Rectifier](./09_Pilgrim_ID_Rectifier/) — Homography rectification, white balance, CLAHE, optional OCR.
-10. [Multi-Exposure HDR Fusion for Harsh Desert Lighting](./10_HDR_Fusion/) — Exposure linearization, weighted merge, tone mapping, optional ghost removal.
-11. [Build-Your-Own-ISP Demo](./11_Custom_ISP/) — Black-level correction, demosaicing, white balance, gamma, Streamlit/Gradio interface.
-12. [AR Museum & Campus Exhibit Guide](./12_AR_Campus_Guide/) — Camera calibration, ArUco/custom marker detection, solvePnP, anchored overlay.
-13. [Egyptian Crop Leaf-Disease Classifier](./13_Crop_Disease_Classifier/) — Classical feature baseline, transfer-learned CNN, accuracy comparison.
-14. [Arabic OCR Character/Word Classifier](./14_Arabic_OCR/) — Binarization, connected components, segmented-character CNN classification.
-15. [Deepfake / Face-Swap Frame Detector](./15_Deepfake_Detector/) — Face detection/cropping, transfer-learned real/fake classifier, frame/video prediction.
-16. [Cairo Junction Vehicle Counter & Classifier](./16_Vehicle_Counter/) — MOG2 detection, morphology, CNN crop classification, line-crossing counts.
-17. [Hajj/Umrah Crowd Density Estimator](./17_Hajj_Crowd_Density/) — Classical density baseline, segmentation or CNN density estimation, heatmap.
-18. [Medical Imaging Screening Classifier](./18_Medical_Imaging/) — Transfer-learned CNN, confusion matrix, precision/recall, optional interpretability.
+## Reproducibility and responsible use
 
-## Development policy
-- Implement and test projects incrementally.
-- Add screenshots, sample outputs, and measured evaluation results only after running the code.
-- Respect dataset licenses and protect personal or sensitive data.
-- Keep project-specific dependencies inside each project folder.
+- Follow each project's README for its own run command and dependencies.
+- Demo data may be synthetic; consult each README before interpreting outputs.
+- Report only metrics produced by a documented run on the stated dataset.
+- Do not treat educational demos as validated safety, forensic, or medical systems.
+- Do not commit private images, credentials, API keys, or unlicensed datasets.
+
+## License
+
+See [LICENSE](./LICENSE). Third-party datasets and media remain subject to their own licenses and terms.
+
+## Final handoff notes
+
+The repository was checked for Python syntax errors. The synthetic/demo entry points for Projects 14–18 were also smoke-tested successfully in the preparation environment. This does not mean every project has been validated on real-world data or on every Windows setup. Use each project's README for its exact command and dependencies. Several advanced projects are intentionally educational baselines and are labelled as such; do not present synthetic-demo results as real-world accuracy.
