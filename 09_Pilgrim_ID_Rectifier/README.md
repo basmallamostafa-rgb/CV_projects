@@ -34,3 +34,13 @@ python main.py --input data/samples/your_tag.jpg --experiments
 
 ## Limitations
 The sample test is synthetic. Automatic corner detection may fail when document edges are occluded, low contrast, or outside the frame; the current pipeline does not guarantee OCR readability. The catalog stretch goal is OCR with character-accuracy reporting; OCR is not included in this baseline. Test on real, non-sensitive sample tags before making deployment claims. Avoid using real identity documents or personal data in a public repository.
+
+
+## Demo result
+![Project demo result](assets/demo_result.jpg)
+
+This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+
+
+## Sample run result
+The included sample was rectified to **973×595 px**. The CLAHE comparison recorded grayscale standard deviations of 39.06, 38.703, and 38.311 for clip limits 1.5, 2.5, and 4.0 respectively; this is a contrast descriptor, not OCR accuracy.

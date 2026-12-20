@@ -42,3 +42,13 @@ python main.py --input path\to\your_image.jpg
 ## Dependencies
 - OpenCV Contrib (provides `cv2.aruco`)
 - NumPy
+
+
+## Demo result
+![Project demo result](assets/demo_result.jpg)
+
+This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+
+
+## Sample run result
+The generated scene detected **2 ArUco markers** (IDs 0 and 1), and pose estimation succeeded for both. The camera model is approximate and the scene is synthetic.

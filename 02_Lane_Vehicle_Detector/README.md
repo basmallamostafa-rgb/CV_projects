@@ -29,17 +29,34 @@ pip install -r requirements.txt
 ## Usage
 
 ```bash
-python main.py --input road_video.mp4
+python main.py --input data/synthetic_lane_demo.mp4
 ```
 
 Display the processed video:
 
 ```bash
-python main.py --input road_video.mp4 --display
+python main.py --input data/synthetic_lane_demo.mp4 --display
 ```
 
 ## Output
 The processed video is saved to `output/lane_detection.mp4` by default. Detected lane markings are displayed in green.
 
+
+## My Improvements
+- Added weighted line fitting so longer Hough segments contribute more strongly to the estimated lane boundaries.
+- Added temporal smoothing with a short history buffer to reduce frame-to-frame flicker.
+- Added a trapezoidal road-region mask and slope/position filtering to reject many irrelevant line segments.
+- Added a visible status message for full, partial, or missing lane detection.
+
 ## Limitations
 Detection accuracy depends on lighting, road visibility, camera angle, and lane-marking condition. The current implementation focuses on lane-marking detection; vehicle detection is not implemented.
+
+
+## Demo result
+![Lane detector demo](assets/demo_result.png)
+
+The bundled clip is synthetic and is intended only as a reproducible smoke test, not a real-road performance evaluation.
+
+
+## Sample run result
+The bundled synthetic road clip was processed successfully: **24 frames**. This validates the demo pipeline only; it is not a real-road lane-detection benchmark.

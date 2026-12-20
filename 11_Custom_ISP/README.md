@@ -32,3 +32,13 @@ python main.py --experiments
 
 ## Data and limitations
 The bundled examples are **simulated Bayer mosaics** generated from synthetic RGB illustrations. They demonstrate the pipeline and UI, but are not camera RAW captures and do not establish real-camera image quality. For an uploaded file, use a single-channel Bayer mosaic (not a normal RGB JPEG). The app currently uses OpenCV demosaicing and a simple Gray-World white-balance baseline.
+
+
+## Demo result
+![Project demo result](assets/demo_result.png)
+
+This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+
+
+## Sample run result
+On the synthetic Bayer color-block sample, Gray-World output channel means were **101.91 / 101.90 / 101.40** (RGB), compared with **108.18 / 113.88 / 85.13** without adjustment. These descriptive means are not a color-accuracy ground-truth metric.

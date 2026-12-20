@@ -27,5 +27,23 @@ Parameter experiments: `python main.py --experiments`
 ## Data attribution
 The included nature sample images were obtained from the public sample collection at `https://github.com/Avinash793/panoramic-image-stitching`. They are sample data, not MSA campus photographs.
 
+
+## My Improvements
+- Added a command-line switch to compare ORB and SIFT feature detectors.
+- Added a 3×3 parameter experiment over Lowe ratio thresholds (0.70, 0.75, 0.85) and RANSAC thresholds (3, 5, 8 pixels).
+- Recorded good-match counts, RANSAC inliers, and inlier ratios in JSON reports so parameter choices can be inspected.
+- Implemented distance-transform feather blending to reduce hard seams between warped images.
+- Supports stitching an ordered sequence of two or more images rather than only a single fixed pair.
+
 ## Limitations
 Requires substantial overlap and mostly rotational camera movement. Parallax, motion, exposure changes, low texture and incorrect image order can reduce alignment quality. Images are processed in filename order.
+
+
+## Demo result
+![Project demo result](assets/demo_result.jpg)
+
+This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+
+
+## Sample run result
+On the included three-image sample, ORB matching reported **303/311 RANSAC inliers (97.43%)** for image 1→2 and **241/255 (94.51%)** for image 2→3. These are sample-specific match inlier ratios, not panorama accuracy.

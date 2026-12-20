@@ -66,7 +66,7 @@
         0.731,
         0.123,
         0.063,
-        0.111
+        0.107
       ],
       "marked_options": [
         "A"
@@ -80,7 +80,7 @@
       "question": 5,
       "ratios": [
         0.059,
-        0.123,
+        0.126,
         0.7,
         0.099
       ],
@@ -89,7 +89,7 @@
       ],
       "answer": "C",
       "status": "answered",
-      "confidence_margin": 0.577,
+      "confidence_margin": 0.573,
       "correct": false
     },
     {
@@ -97,7 +97,7 @@
       "ratios": [
         0.091,
         0.676,
-        0.099,
+        0.103,
         0.091
       ],
       "marked_options": [
@@ -105,16 +105,16 @@
       ],
       "answer": "B",
       "status": "answered",
-      "confidence_margin": 0.577,
+      "confidence_margin": 0.573,
       "correct": false
     },
     {
       "question": 7,
       "ratios": [
         0.091,
-        0.142,
+        0.138,
         0.115,
-        0.668
+        0.664
       ],
       "marked_options": [
         "D"
@@ -146,7 +146,7 @@
         0.19,
         0.652,
         0.221,
-        0.209
+        0.213
       ],
       "marked_options": [
         "B"
@@ -160,8 +160,8 @@
       "question": 10,
       "ratios": [
         0.194,
-        0.221,
-        0.636,
+        0.225,
+        0.632,
         0.213
       ],
       "marked_options": [
@@ -169,15 +169,15 @@
       ],
       "answer": "C",
       "status": "answered",
-      "confidence_margin": 0.415,
+      "confidence_margin": 0.407,
       "correct": false
     },
     {
       "question": 11,
       "ratios": [
         0.249,
-        0.64,
-        0.273,
+        0.636,
+        0.277,
         0.261
       ],
       "marked_options": [
@@ -185,7 +185,7 @@
       ],
       "answer": "B",
       "status": "answered",
-      "confidence_margin": 0.368,
+      "confidence_margin": 0.36,
       "correct": false
     },
     {
@@ -194,7 +194,7 @@
         0.261,
         0.273,
         0.573,
-        0.233
+        0.229
       ],
       "marked_options": [
         "C"
@@ -207,7 +207,7 @@
     {
       "question": 13,
       "ratios": [
-        0.273,
+        0.265,
         0.229,
         0.241,
         0.557
@@ -217,7 +217,7 @@
       ],
       "answer": "D",
       "status": "answered",
-      "confidence_margin": 0.285,
+      "confidence_margin": 0.292,
       "correct": false
     },
     {
@@ -226,21 +226,21 @@
         0.289,
         0.289,
         0.289,
-        0.542
+        0.545
       ],
       "marked_options": [
         "D"
       ],
       "answer": "D",
       "status": "answered",
-      "confidence_margin": 0.253,
+      "confidence_margin": 0.257,
       "correct": false
     },
     {
       "question": 15,
       "ratios": [
         0.285,
-        0.292,
+        0.289,
         0.285,
         0.486
       ],
@@ -249,7 +249,7 @@
       ],
       "answer": "D",
       "status": "answered",
-      "confidence_margin": 0.194,
+      "confidence_margin": 0.198,
       "correct": true
     },
     {
@@ -287,8 +287,8 @@
     {
       "question": 18,
       "ratios": [
-        0.292,
-        0.292,
+        0.296,
+        0.289,
         0.391,
         0.289
       ],
@@ -297,21 +297,21 @@
       ],
       "answer": null,
       "status": "low_confidence",
-      "confidence_margin": 0.099,
+      "confidence_margin": 0.095,
       "correct": null
     },
     {
       "question": 19,
       "ratios": [
-        0.285,
+        0.289,
         0.316,
-        0.237,
+        0.249,
         0.265
       ],
       "marked_options": [],
       "answer": null,
       "status": "blank",
-      "confidence_margin": 0.032,
+      "confidence_margin": 0.028,
       "correct": null
     },
     {
@@ -319,13 +319,13 @@
       "ratios": [
         0.3,
         0.229,
-        0.265,
-        0.289
+        0.257,
+        0.285
       ],
       "marked_options": [],
       "answer": null,
       "status": "blank",
-      "confidence_margin": 0.012,
+      "confidence_margin": 0.016,
       "correct": null
     }
   ]

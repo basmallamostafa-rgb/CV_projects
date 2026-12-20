@@ -41,3 +41,13 @@ This is a controlled prototype for the included 20-question template. Bubble coo
 - Sheets processed: **10**
 - Mean score across generated sheets: **24.0%** (synthetic controlled data only).
 - Threshold sweep: **5** ratios tested; see `output/threshold_experiment.json`.
+
+
+## Demo result
+![Project demo result](assets/demo_result.jpg)
+
+This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+
+
+## Sample run result
+The synthetic batch processed **10 sheets**; the recorded mean score was **24.0%**. These are generated test sheets, not real student submissions.

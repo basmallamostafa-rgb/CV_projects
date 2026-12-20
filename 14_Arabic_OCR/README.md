@@ -16,3 +16,13 @@ The `--demo` flag is required. Outputs are written to `output/`: preprocessing i
 
 ## Limitations
 The included samples are tiny synthetic fixtures. Connected components are visualized, but the current classifier compares the complete thresholded test image with each template; it does not classify each component separately. This is not a trained CNN and does not perform full Arabic word/line OCR. No real-world accuracy claim is made.
+
+
+## Demo result
+![Project demo result](assets/demo_result.png)
+
+This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+
+
+## Sample run result
+The synthetic template-matching demo returned character **ث** with binary-template distance **0.0**. The sample is tiny and synthetic; this is not word-level OCR performance.

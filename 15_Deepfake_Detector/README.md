@@ -20,3 +20,13 @@ python main.py --demo
 
 ## Limitations
 Blur and edge statistics alone cannot reliably distinguish real from manipulated media. A proper deepfake project requires face detection/cropping, a trained model using a licensed real/fake dataset, subject/video-independent evaluation, and calibrated reporting. Do not use this demo to make authenticity or forensic decisions.
+
+
+## Demo result
+![Project demo result](assets/demo_result.png)
+
+This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+
+
+## Sample run result
+The synthetic video demo processed **40 frames**; 20 were marked “fake-like” by the blur/edge heuristic and the video-level vote was “REAL-LIKE”. This is not validated deepfake detection.

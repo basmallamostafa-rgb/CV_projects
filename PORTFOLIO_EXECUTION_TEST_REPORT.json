@@ -1,0 +1,113 @@
+{
+  "method": "Each project folder was copied to a fresh source-checkout directory without .git, __pycache__, or .pyc files, then the command was executed using the already available Python runtime and installed packages. This is a fresh source-checkout smoke test, not a fully isolated dependency-install test: requirements.txt packages were not reinstalled in new virtual environments. GUI/browser-only flows for Projects 01 and 11 were not launched.",
+  "results": [
+    {
+      "project": "01_Document_ID_Scanner",
+      "command": "python -c \"import cv2; import sys; sys.path.insert(0, 'src'); from scanner import scan_document; scan_document(cv2.imread('data/synthetic_document.jpg'))\"",
+      "status": "PASS",
+      "note": "Processing function tested programmatically; Tk desktop GUI not launched in headless environment."
+    },
+    {
+      "project": "02_Lane_Vehicle_Detector",
+      "command": "python main.py --input data/synthetic_lane_demo.mp4",
+      "status": "PASS",
+      "note": "Uses bundled synthetic 24-frame road clip; not real-road evaluation."
+    },
+    {
+      "project": "03_Campus_Panorama",
+      "command": "python main.py --experiments",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "project": "04_Egyptian_Coin_Counter",
+      "command": "python main.py --experiments",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "project": "05_Bubble_Sheet_Grader",
+      "command": "python main.py",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "project": "06_Sports_Court_Detector",
+      "command": "python main.py --experiments",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "project": "07_Smart_Parking",
+      "command": "python main.py --experiments",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "project": "08_Fruit_Sizer",
+      "command": "python main.py --experiments",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "project": "09_Pilgrim_ID_Rectifier",
+      "command": "python main.py --experiments",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "project": "10_HDR_Fusion",
+      "command": "python main.py --experiments",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "project": "11_Custom_ISP",
+      "command": "python main.py --experiments",
+      "status": "PASS",
+      "note": "CLI experiment tested; Streamlit browser UI not launched in this environment."
+    },
+    {
+      "project": "12_AR_Campus_Guide",
+      "command": "python main.py",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "project": "13_Crop_Disease_Classifier",
+      "command": "python main.py --demo",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "project": "14_Arabic_OCR",
+      "command": "python main.py --demo",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "project": "15_Deepfake_Detector",
+      "command": "python main.py --demo",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "project": "16_Vehicle_Counter",
+      "command": "python main.py",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "project": "17_Hajj_Crowd_Density",
+      "command": "python main.py",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "project": "18_Medical_Imaging",
+      "command": "python main.py",
+      "status": "PASS",
+      "note": ""
+    }
+  ]
+}

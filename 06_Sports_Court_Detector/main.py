@@ -2,7 +2,7 @@ from pathlib import Path
 import argparse, json
 import cv2
 import numpy as np
-from src.court_detector import detect_lines, draw_detected_lines, warp_to_topdown, run_experiments
+from court_detector import detect_lines, draw_detected_lines, warp_to_topdown, run_experiments
 
 ROOT = Path(__file__).resolve().parent
 
@@ -45,6 +45,7 @@ def main():
             raise SystemExit("For a real photo, create data/court_corners.json with 4 points ordered TL, TR, BR, BL; update main.py to use it.")
         corners = json.loads(corner_file.read_text())
 
+    (ROOT / "output").mkdir(parents=True, exist_ok=True)
     mask, segments = detect_lines(image, "combined")
     overlay, count = draw_detected_lines(image, segments)
     topdown, H = warp_to_topdown(image, corners)

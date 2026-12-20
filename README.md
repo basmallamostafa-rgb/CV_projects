@@ -25,6 +25,19 @@ A collection of 18 standalone Computer Vision course projects. Each project is m
 | 17 | [Hajj Crowd Density](./17_Hajj_Crowd_Density/) | Blob-based density heuristic and heatmap |
 | 18 | [Medical Imaging](./18_Medical_Imaging/) | Classical feature and Logistic Regression baseline |
 
+## Portfolio milestone navigation
+
+The course strategy groups the work into four thematic milestones. The 18 catalog projects are kept in this single umbrella repository; the pages below group them for easier review without duplicating source files.
+
+| Milestone | Navigation page | Focus |
+|---|---|---|
+| 1 | [Classical Vision Toolkit](./milestones/01_CLASSICAL_VISION_TOOLKIT.md) | Classical image processing, edges, geometry and feature detection |
+| 2 | [Camera & Image Pipeline Suite](./milestones/02_CAMERA_IMAGE_PIPELINE.md) | Stitching, image correction, HDR, ISP and AR |
+| 3 | [Deep Vision & Learning](./milestones/03_DEEP_VISION.md) | Learning-oriented projects and educational baselines |
+| 4 | [Motion & Segmentation Toolkit](./milestones/04_MOTION_SEGMENTATION.md) | Motion, foreground segmentation, counting and occupancy |
+
+See the [Portfolio Compliance Review](./PORTFOLIO_COMPLIANCE_REVIEW.md) and [Execution Test Report](./PORTFOLIO_EXECUTION_TEST_REPORT.md) for the documented checklist and fresh-checkout smoke-test results.
+
 ## Reproducibility and responsible use
 
 - Follow each project's README for its own run command and dependencies.
@@ -39,4 +52,4 @@ See [LICENSE](./LICENSE). Third-party datasets and media remain subject to their
 
 ## Final handoff notes
 
-The repository was checked for Python syntax errors. The synthetic/demo entry points for Projects 14–18 were also smoke-tested successfully in the preparation environment. This does not mean every project has been validated on real-world data or on every Windows setup. Use each project's README for its exact command and dependencies. Several advanced projects are intentionally educational baselines and are labelled as such; do not present synthetic-demo results as real-world accuracy.
+All 18 project folders include a linked static demo-result image and a sample-run note. The smoke-test commands were executed from fresh source-copy checkouts; see [Portfolio Execution Test Report](./PORTFOLIO_EXECUTION_TEST_REPORT.md). Dependencies were not reinstalled in isolated virtual environments. Project 01's Tk GUI and Project 11's Streamlit UI were not launched in the headless validation environment. Synthetic-demo results are not real-world accuracy claims.

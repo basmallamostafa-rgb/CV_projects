@@ -16,8 +16,8 @@
       "question": 1,
       "ratios": [
         0.87,
-        0.158,
-        0.107,
+        0.162,
+        0.111,
         0.134
       ],
       "marked_options": [
@@ -25,7 +25,7 @@
       ],
       "answer": "A",
       "status": "answered",
-      "confidence_margin": 0.711,
+      "confidence_margin": 0.708,
       "correct": false
     },
     {
@@ -33,7 +33,7 @@
       "ratios": [
         0.826,
         0.138,
-        0.091,
+        0.087,
         0.119
       ],
       "marked_options": [
@@ -47,7 +47,7 @@
     {
       "question": 3,
       "ratios": [
-        0.075,
+        0.079,
         0.13,
         0.087,
         0.767
@@ -64,7 +64,7 @@
       "question": 4,
       "ratios": [
         0.063,
-        0.119,
+        0.115,
         0.075,
         0.731
       ],
@@ -73,14 +73,14 @@
       ],
       "answer": "D",
       "status": "answered",
-      "confidence_margin": 0.613,
+      "confidence_margin": 0.617,
       "correct": false
     },
     {
       "question": 5,
       "ratios": [
         0.668,
-        0.123,
+        0.119,
         0.087,
         0.087
       ],
@@ -89,13 +89,13 @@
       ],
       "answer": "A",
       "status": "answered",
-      "confidence_margin": 0.545,
+      "confidence_margin": 0.549,
       "correct": false
     },
     {
       "question": 6,
       "ratios": [
-        0.087,
+        0.091,
         0.138,
         0.126,
         0.676
@@ -146,7 +146,7 @@
         0.198,
         0.237,
         0.652,
-        0.225
+        0.229
       ],
       "marked_options": [
         "C"
@@ -159,9 +159,9 @@
     {
       "question": 10,
       "ratios": [
-        0.245,
+        0.241,
         0.257,
-        0.648,
+        0.652,
         0.261
       ],
       "marked_options": [
@@ -169,7 +169,7 @@
       ],
       "answer": "C",
       "status": "answered",
-      "confidence_margin": 0.387,
+      "confidence_margin": 0.391,
       "correct": false
     },
     {
@@ -177,8 +177,8 @@
       "ratios": [
         0.605,
         0.273,
-        0.229,
-        0.221
+        0.233,
+        0.225
       ],
       "marked_options": [
         "A"
@@ -191,8 +191,8 @@
     {
       "question": 12,
       "ratios": [
-        0.241,
-        0.597,
+        0.249,
+        0.593,
         0.281,
         0.229
       ],
@@ -201,32 +201,32 @@
       ],
       "answer": "B",
       "status": "answered",
-      "confidence_margin": 0.316,
+      "confidence_margin": 0.312,
       "correct": false
     },
     {
       "question": 13,
       "ratios": [
         0.289,
+        0.281,
         0.285,
-        0.285,
-        0.553
+        0.561
       ],
       "marked_options": [
         "D"
       ],
       "answer": "D",
       "status": "answered",
-      "confidence_margin": 0.265,
+      "confidence_margin": 0.273,
       "correct": false
     },
     {
       "question": 14,
       "ratios": [
-        0.281,
+        0.273,
         0.502,
         0.285,
-        0.269
+        0.265
       ],
       "marked_options": [
         "B"
@@ -255,17 +255,17 @@
     {
       "question": 16,
       "ratios": [
-        0.296,
+        0.292,
         0.289,
-        0.427,
-        0.296
+        0.431,
+        0.292
       ],
       "marked_options": [
         "C"
       ],
       "answer": "C",
       "status": "answered",
-      "confidence_margin": 0.13,
+      "confidence_margin": 0.138,
       "correct": true
     },
     {
@@ -288,16 +288,16 @@
       "question": 18,
       "ratios": [
         0.352,
-        0.265,
+        0.261,
         0.237,
-        0.237
+        0.241
       ],
       "marked_options": [
         "A"
       ],
       "answer": null,
       "status": "low_confidence",
-      "confidence_margin": 0.087,
+      "confidence_margin": 0.091,
       "correct": null
     },
     {
@@ -317,15 +317,15 @@
     {
       "question": 20,
       "ratios": [
-        0.273,
+        0.269,
         0.285,
-        0.312,
+        0.316,
         0.273
       ],
       "marked_options": [],
       "answer": null,
       "status": "blank",
-      "confidence_margin": 0.028,
+      "confidence_margin": 0.032,
       "correct": null
     }
   ]

@@ -37,3 +37,13 @@ For a real court image, place it in `data/` and provide its four court-boundary 
 - The current demo uses known corner coordinates; automatic court-boundary corner estimation is not implemented.
 - The segmentation experiment reports pixel and Hough-segment counts, not ground-truth precision/recall. A labelled real-court image is needed for accuracy claims.
 - Court dimensions are normalized to a 900×600 output; this is a tactical visualization, not a metric calibration.
+
+
+## Demo result
+![Project demo result](assets/demo_result.jpg)
+
+This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+
+
+## Sample run result
+The combined-mask run produced **86 Hough line segments** and a **900×600** normalized top-down view on the generated synthetic court. This is not a real-court precision/recall score.

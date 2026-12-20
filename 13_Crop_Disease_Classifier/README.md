@@ -90,3 +90,13 @@ python main.py --predict "data/test/healthy/example.jpg"
 
 - `main.py` — command-line entry point.
 - `src/leaf_disease.py` — feature extraction, synthetic smoke test, kNN training/evaluation, transfer-learning training, and CNN prediction.
+
+
+## Demo result
+![Project demo result](assets/demo_result.jpg)
+
+This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+
+
+## Sample run result
+The synthetic smoke test completed and returned the demo label `leaf_spot`. This is not a trained disease model result or an accuracy measurement.

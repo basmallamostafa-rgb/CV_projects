@@ -19,3 +19,13 @@ python main.py
 
 ## Limitations and safety
 The repository does not include a validated clinical dataset. Do not interpret outputs as diagnoses or use them for patient care. A meaningful study requires a licensed public dataset, patient-level separation between training and test data, class-imbalance analysis, and independent validation.
+
+
+## Demo result
+![Project demo result](assets/demo_result.png)
+
+This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+
+
+## Sample run result
+The educational classifier evaluated **24 synthetic medical-like images** (12 per class) and recorded 100% accuracy on that synthetic split. This result is not clinical evidence and must not be generalized to medical images.

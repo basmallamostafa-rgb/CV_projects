@@ -17,7 +17,7 @@
       "ratios": [
         0.913,
         0.174,
-        0.119,
+        0.115,
         0.142
       ],
       "marked_options": [
@@ -33,7 +33,7 @@
       "ratios": [
         0.866,
         0.15,
-        0.103,
+        0.099,
         0.126
       ],
       "marked_options": [
@@ -80,7 +80,7 @@
       "question": 5,
       "ratios": [
         0.059,
-        0.123,
+        0.119,
         0.083,
         0.731
       ],
@@ -89,7 +89,7 @@
       ],
       "answer": "D",
       "status": "answered",
-      "confidence_margin": 0.609,
+      "confidence_margin": 0.613,
       "correct": false
     },
     {
@@ -112,7 +112,7 @@
       "question": 7,
       "ratios": [
         0.091,
-        0.66,
+        0.664,
         0.123,
         0.115
       ],
@@ -121,7 +121,7 @@
       ],
       "answer": "B",
       "status": "answered",
-      "confidence_margin": 0.538,
+      "confidence_margin": 0.542,
       "correct": false
     },
     {
@@ -143,7 +143,7 @@
     {
       "question": 9,
       "ratios": [
-        0.19,
+        0.186,
         0.209,
         0.628,
         0.166
@@ -161,7 +161,7 @@
       "ratios": [
         0.209,
         0.64,
-        0.217,
+        0.221,
         0.221
       ],
       "marked_options": [
@@ -178,14 +178,14 @@
         0.241,
         0.273,
         0.273,
-        0.64
+        0.636
       ],
       "marked_options": [
         "D"
       ],
       "answer": "D",
       "status": "answered",
-      "confidence_margin": 0.368,
+      "confidence_margin": 0.364,
       "correct": true
     },
     {
@@ -193,7 +193,7 @@
       "ratios": [
         0.265,
         0.285,
-        0.273,
+        0.277,
         0.617
       ],
       "marked_options": [
@@ -257,7 +257,7 @@
       "ratios": [
         0.423,
         0.289,
-        0.261,
+        0.269,
         0.285
       ],
       "marked_options": [
@@ -271,9 +271,9 @@
     {
       "question": 17,
       "ratios": [
-        0.257,
+        0.261,
         0.399,
-        0.265,
+        0.261,
         0.237
       ],
       "marked_options": [
@@ -281,7 +281,7 @@
       ],
       "answer": "B",
       "status": "answered",
-      "confidence_margin": 0.134,
+      "confidence_margin": 0.138,
       "correct": true
     },
     {
@@ -304,9 +304,9 @@
       "question": 19,
       "ratios": [
         0.285,
-        0.352,
-        0.285,
-        0.285
+        0.356,
+        0.289,
+        0.281
       ],
       "marked_options": [
         "B"

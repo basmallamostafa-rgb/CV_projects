@@ -60,3 +60,13 @@ The included sample was processed with the enhanced detector. A seven-value `par
 ## Sample image attribution
 
 Sample image: `عملات_مصرية_34.jpg`, obtained from Wikimedia Commons, Category: Coins of modern Egypt. The image is included for demonstration and testing; check the individual file page for its exact license and attribution requirements before redistribution.
+
+
+## Demo result
+![Project demo result](assets/demo_result.jpg)
+
+This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+
+
+## Sample run result
+The included sample produced **4 circle candidates**. No denomination or EGP total was assigned because no physical-size calibration was supplied.

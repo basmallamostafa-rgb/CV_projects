@@ -60,3 +60,13 @@ python main.py --video path/to/parking_clip.mp4
 - `output/occupancy_rate.png` — occupancy rate over time.
 - `output/run_report.json` — run summary.
 - `output/threshold_experiment.json` — five-threshold comparison.
+
+
+## Demo result
+![Project demo result](assets/demo_result.png)
+
+This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+
+
+## Sample run result
+The included synthetic clip report records **220 frames**, **4 bays**, and a mean estimated occupancy rate of **24.89%** at threshold 0.12. This is a synthetic fixed-camera demonstration.

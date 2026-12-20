@@ -14,3 +14,13 @@ python main.py
 
 ## Limitations and safety
 The blob count and thresholds are heuristic and have not been calibrated against a labeled crowd-counting dataset. This is not a validated crowd-safety system and must not be used for operational crowd control or safety decisions. A proper evaluation requires representative elevated-view data, ground-truth counts/density maps, and error analysis.
+
+
+## Demo result
+![Project demo result](assets/demo_result.png)
+
+This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+
+
+## Sample run result
+The synthetic elevated-view image produced **145 candidate blobs** and the heuristic label `CAUTION`. This is not calibrated crowd counting or a safety rating.

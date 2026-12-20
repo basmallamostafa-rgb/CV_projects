@@ -1,5 +1,5 @@
 {
-  "input": "C:\\Users\\Owner\\Downloads\\12_AR_Museum_Campus_Guide\\12_AR_Museum_Campus_Guide\\12_AR_Museum_Campus_Guide\\data\\sample_scene.jpg",
+  "input": "/mnt/data/CV_projects_FINAL/12_AR_Campus_Guide/data/sample_scene.jpg",
   "detected_marker_count": 2,
   "markers": [
     {

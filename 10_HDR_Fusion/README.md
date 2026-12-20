@@ -26,3 +26,13 @@ Outputs are written to `output/`: `middle_exposure.jpg`, `hdr_reinhard.jpg`, `ru
 
 ## Data and limitations
 The bundled exposure bracket is **synthetic**, generated from a controlled high-dynamic-range scene for reproducible pipeline testing. It is not a real camera-captured bracket. Images are assumed to be aligned; motion/ghost removal and camera response calibration are not implemented. Results should be validated on real 3–5 exposure brackets before claiming real-scene performance.
+
+
+## Demo result
+![Project demo result](assets/demo_result.jpg)
+
+This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+
+
+## Sample run result
+The five-exposure synthetic/sample bracket run recorded an HDR dynamic-range ratio of **9.11**, output clipped fraction **0.0%**, and mean output luminance **50.39** for Gaussian weighting + Reinhard tone mapping.

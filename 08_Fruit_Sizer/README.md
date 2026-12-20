@@ -57,3 +57,13 @@ Outputs are written to `output/`:
 4. Adjust `produce_roi` to enclose the produce object, then run `python main.py`.
 
 Perspective distortion, shadows, occlusion, and a reference object at a different depth can affect the measurement. The current project is a single-image, planar calibration demo, not a calibrated 3D measurement system.
+
+
+## Demo result
+![Project demo result](assets/demo_result.jpg)
+
+This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+
+
+## Sample run result
+On the included calibrated tomato sample, GrabCut estimated **48.83 mm × 56.83 mm** (equivalent diameter **52.58 mm**) at 6 pixels/mm. The measurement depends on the supplied calibration and same-plane assumption.
