@@ -20,7 +20,7 @@ The repository contains all 18 project folders and four milestone navigation pag
 | `LICENSE` | Complete | Root MIT license. |
 | Key result / metric | Complete with limitations | Each README includes a sample-run result where measurable. Metrics are explicitly scoped to the included sample or synthetic data. |
 | `My Improvements` | Present | All 18 project READMEs include this section. Claims should be read alongside each project's implementation and limitations. |
-| `What I learned` reflection | Not personalized | The guide's minimal README example includes a short first-person reflection. A genuine reflection should be written by the student based on what they personally learned; it has not been fabricated here. |
+| Short project reflection | Added as a practical note | Each project README now includes a short note about a real implementation choice or limitation. It is written as a technical observation, not as a made-up personal story. |
 | Secrets / private data | Review still recommended | Check all data and media for personal or restricted information before public submission. |
 
 ## Fresh-checkout smoke tests

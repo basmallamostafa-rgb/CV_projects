@@ -65,8 +65,10 @@ python main.py --video path/to/parking_clip.mp4
 ## Demo result
 ![Project demo result](assets/demo_result.png)
 
-This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+The occupancy result is produced from the bundled demonstration clip and configured parking-bay regions. It is intended to show the processing flow, not to measure a real car park.
 
+## Practical note
+The bay regions need to be placed carefully. A fixed camera and stable lighting are important because background subtraction can react to shadows and other scene changes.
 
 ## Sample run result
 The included synthetic clip report records **220 frames**, **4 bays**, and a mean estimated occupancy rate of **24.89%** at threshold 0.12. This is a synthetic fixed-camera demonstration.

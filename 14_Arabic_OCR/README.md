@@ -21,8 +21,10 @@ The included samples are tiny synthetic fixtures. Connected components are visua
 ## Demo result
 ![Project demo result](assets/demo_result.png)
 
-This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+The included Arabic characters are tiny synthetic samples. The current comparison is template matching on the full thresholded image, not full word or line recognition.
 
+## Practical note
+Template matching is easy to inspect, but it is sensitive to character size, position and shape. Segmenting individual characters would be a necessary next step before attempting word-level OCR.
 
 ## Sample run result
 The synthetic template-matching demo returned character **ث** with binary-template distance **0.0**. The sample is tiny and synthetic; this is not word-level OCR performance.

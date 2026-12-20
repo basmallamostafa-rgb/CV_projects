@@ -19,8 +19,10 @@ The blob count and thresholds are heuristic and have not been calibrated against
 ## Demo result
 ![Project demo result](assets/demo_result.png)
 
-This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+The heatmap and label are generated from the bundled synthetic elevated-view image. The blob count and thresholds have not been calibrated against real crowd counts.
 
+## Practical note
+A heatmap is useful for showing where image activity is concentrated, but it should not be treated as a people count. Ground-truth density maps would be needed to validate the estimate.
 
 ## Sample run result
 The synthetic elevated-view image produced **145 candidate blobs** and the heuristic label `CAUTION`. This is not calibrated crowd counting or a safety rating.

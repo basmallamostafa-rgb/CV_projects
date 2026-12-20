@@ -52,4 +52,4 @@ See [LICENSE](./LICENSE). Third-party datasets and media remain subject to their
 
 ## Final handoff notes
 
-All 18 project folders include a linked static demo-result image and a sample-run note. The smoke-test commands were executed from fresh source-copy checkouts; see [Portfolio Execution Test Report](./PORTFOLIO_EXECUTION_TEST_REPORT.md). Dependencies were not reinstalled in isolated virtual environments. Project 01's Tk GUI and Project 11's Streamlit UI were not launched in the headless validation environment. Synthetic-demo results are not real-world accuracy claims.
+Each project README includes its own example output and a short note explaining what that example shows. The command-line checks are listed in [Portfolio Execution Test Report](./PORTFOLIO_EXECUTION_TEST_REPORT.md). They were run from fresh source copies using the available Python environment; dependencies were not reinstalled in separate virtual environments. Project 01's desktop window and Project 11's Streamlit page were not opened during those checks. Check each project's data and limitations before interpreting its sample result.

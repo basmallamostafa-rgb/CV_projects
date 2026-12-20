@@ -62,8 +62,10 @@ Perspective distortion, shadows, occlusion, and a reference object at a differen
 ## Demo result
 ![Project demo result](assets/demo_result.jpg)
 
-This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+The bundled fruit image and mask are test assets. The size estimate uses the supplied pixel-to-millimetre calibration, so changing the camera distance or reference setup changes the measurement.
 
+## Practical note
+The calibration step is just as important as the segmentation. A clean mask can still produce the wrong physical size if the reference object is not in the same plane as the fruit.
 
 ## Sample run result
 On the included calibrated tomato sample, GrabCut estimated **48.83 mm × 56.83 mm** (equivalent diameter **52.58 mm**) at 6 pixels/mm. The measurement depends on the supplied calibration and same-plane assumption.

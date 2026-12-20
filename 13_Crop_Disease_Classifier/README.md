@@ -95,8 +95,10 @@ python main.py --predict "data/test/healthy/example.jpg"
 ## Demo result
 ![Project demo result](assets/demo_result.jpg)
 
-This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+The bundled demo uses synthetic leaf illustrations. It checks that the feature and prediction path runs; it is not evidence that the classifier can identify disease in real crops.
 
+## Practical note
+The classical baseline and the MobileNet training path are separate parts of the project. A fair comparison needs a real labelled dataset and the same held-out test split for both models.
 
 ## Sample run result
 The synthetic smoke test completed and returned the demo label `leaf_spot`. This is not a trained disease model result or an accuracy measurement.

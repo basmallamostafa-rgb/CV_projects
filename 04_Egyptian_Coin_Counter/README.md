@@ -65,8 +65,10 @@ Sample image: `عملات_مصرية_34.jpg`, obtained from Wikimedia Commons, C
 ## Demo result
 ![Project demo result](assets/demo_result.jpg)
 
-This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+The example image contains four coin candidates. Since the image has no known-size reference, the program reports circles without assigning denominations or a total value.
 
+## Practical note
+Circle detection is the reliable part of this sample. Estimating the coin value needs a scale reference and verified coin dimensions; pixel diameter by itself is not enough.
 
 ## Sample run result
 The included sample produced **4 circle candidates**. No denomination or EGP total was assigned because no physical-size calibration was supplied.

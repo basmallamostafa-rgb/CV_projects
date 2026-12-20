@@ -23,8 +23,10 @@ This is a classical computer-vision baseline. Test different lighting, angles an
 ## Demo result
 ![Project demo result](assets/demo_result.png)
 
-This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+The sample shows the page after corner detection and perspective correction. The green outline is useful for checking whether the detected boundary follows the document before exporting the scan.
 
+## Practical note
+A useful part of this project is seeing how much the final scan depends on finding all four corners correctly. If one corner is missed, the perspective correction will also be wrong.
 
 ## Sample run result
 The included generated sample passed four-corner detection, perspective correction, and adaptive thresholding. This is a functional smoke test, not a detection-accuracy measurement.

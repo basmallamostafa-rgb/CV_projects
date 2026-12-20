@@ -37,8 +37,10 @@ The bundled examples are **simulated Bayer mosaics** generated from synthetic RG
 ## Demo result
 ![Project demo result](assets/demo_result.png)
 
-This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+The examples are simulated Bayer mosaics rather than RAW files captured by a camera sensor. They are used to demonstrate the ISP stages and controls.
 
+## Practical note
+Looking at each processing stage separately makes it easier to see where color and brightness change. The simulated inputs are useful for testing the pipeline, but they cannot establish real-camera image quality.
 
 ## Sample run result
 On the synthetic Bayer color-block sample, Gray-World output channel means were **101.91 / 101.90 / 101.40** (RGB), compared with **108.18 / 113.88 / 85.13** without adjustment. These descriptive means are not a color-accuracy ground-truth metric.

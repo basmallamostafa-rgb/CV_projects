@@ -46,8 +46,10 @@ This is a controlled prototype for the included 20-question template. Bubble coo
 ## Demo result
 ![Project demo result](assets/demo_result.jpg)
 
-This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+The included batch contains ten generated answer sheets, including blank and multiple-mark cases. These are controlled test sheets, not real student submissions.
 
+## Practical note
+The confidence and multiple-mark checks matter because an uncertain answer should be flagged rather than silently counted as correct or incorrect.
 
 ## Sample run result
 The synthetic batch processed **10 sheets**; the recorded mean score was **24.0%**. These are generated test sheets, not real student submissions.

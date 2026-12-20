@@ -39,8 +39,10 @@ The sample test is synthetic. Automatic corner detection may fail when document 
 ## Demo result
 ![Project demo result](assets/demo_result.jpg)
 
-This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+The bundled tag is synthetic and contains fictional text. The output demonstrates perspective correction, white balance and contrast enhancement; it does not read or verify identity information.
 
+## Practical note
+Rectifying the tag improves its shape for later processing, but it does not guarantee that the text becomes readable. OCR would need to be added and evaluated separately.
 
 ## Sample run result
 The included sample was rectified to **973×595 px**. The CLAHE comparison recorded grayscale standard deviations of 39.06, 38.703, and 38.311 for clip limits 1.5, 2.5, and 4.0 respectively; this is a contrast descriptor, not OCR accuracy.

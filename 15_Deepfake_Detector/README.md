@@ -25,8 +25,10 @@ Blur and edge statistics alone cannot reliably distinguish real from manipulated
 ## Demo result
 ![Project demo result](assets/demo_result.png)
 
-This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+The demo processes a generated video and labels frames using blur and edge statistics. These labels are heuristic and do not indicate whether a video is genuinely manipulated.
 
+## Practical note
+Sharpness and edge density are simple signals, not reliable proof of authenticity. A real detector would need a trained model and evaluation on separate real and manipulated videos.
 
 ## Sample run result
 The synthetic video demo processed **40 frames**; 20 were marked “fake-like” by the blur/edge heuristic and the video-level vote was “REAL-LIKE”. This is not validated deepfake detection.

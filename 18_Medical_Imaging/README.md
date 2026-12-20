@@ -24,8 +24,10 @@ The repository does not include a validated clinical dataset. Do not interpret o
 ## Demo result
 ![Project demo result](assets/demo_result.png)
 
-This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+The reported result uses synthetic medical-like images. It only checks the feature and classifier workflow; it is not a clinical result and should not be used for diagnosis.
 
+## Practical note
+The histogram and gradient features provide a simple baseline that is easy to inspect. Medical-image performance would need a real, properly split dataset and independent validation before any clinical interpretation.
 
 ## Sample run result
 The educational classifier evaluated **24 synthetic medical-like images** (12 per class) and recorded 100% accuracy on that synthetic split. This result is not clinical evidence and must not be generalized to medical images.

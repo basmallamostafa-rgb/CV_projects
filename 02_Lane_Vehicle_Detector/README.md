@@ -55,8 +55,10 @@ Detection accuracy depends on lighting, road visibility, camera angle, and lane-
 ## Demo result
 ![Lane detector demo](assets/demo_result.png)
 
-The bundled clip is synthetic and is intended only as a reproducible smoke test, not a real-road performance evaluation.
+The image shows the lane-marking pipeline on the bundled synthetic road clip. It is a lane detector; vehicle detection is not part of the current implementation.
 
+## Practical note
+The temporal smoothing helps reduce flicker, but it can also make the displayed lane estimate react more slowly when the road direction changes.
 
 ## Sample run result
 The bundled synthetic road clip was processed successfully: **24 frames**. This validates the demo pipeline only; it is not a real-road lane-detection benchmark.

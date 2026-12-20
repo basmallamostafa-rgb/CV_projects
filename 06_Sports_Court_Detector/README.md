@@ -42,8 +42,10 @@ For a real court image, place it in `data/` and provide its four court-boundary 
 ## Demo result
 ![Project demo result](assets/demo_result.jpg)
 
-This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+The result comes from a generated court image. The four court corners are supplied for this demo; automatic corner detection is not implemented yet.
 
+## Practical note
+Supplying the four corners makes the perspective transform repeatable. The next meaningful test is to measure those corners on a real court image and compare the detected lines with the actual court markings.
 
 ## Sample run result
 The combined-mask run produced **86 Hough line segments** and a **900×600** normalized top-down view on the generated synthetic court. This is not a real-court precision/recall score.

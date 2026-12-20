@@ -31,8 +31,10 @@ The bundled exposure bracket is **synthetic**, generated from a controlled high-
 ## Demo result
 ![Project demo result](assets/demo_result.jpg)
 
-This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+The five-image exposure bracket is generated for testing. The output compares weighting and tone-mapping choices; it is not a result from a real camera bracket.
 
+## Practical note
+The images need to be aligned before fusion. If objects move between exposures, the current implementation can produce ghosting because motion removal is not included.
 
 ## Sample run result
 The five-exposure synthetic/sample bracket run recorded an HDR dynamic-range ratio of **9.11**, output clipped fraction **0.0%**, and mean output luminance **50.39** for Gaussian weighting + Reinhard tone mapping.

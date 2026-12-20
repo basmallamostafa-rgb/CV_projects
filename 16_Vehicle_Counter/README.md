@@ -24,8 +24,10 @@ Per-class vehicle classification is not currently integrated with the tracker/co
 ## Demo result
 ![Project demo result](assets/demo_result.png)
 
-This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+The sample result comes from the bundled synthetic traffic clip. The tracker counts line crossings; the separate vehicle-classifier training script is not connected to this counting result.
 
+## Practical note
+Centroid matching is lightweight and works for a controlled demo, but nearby vehicles can merge into one foreground region or swap identities. Real traffic footage is needed to measure counting errors.
 
 ## Sample run result
 The synthetic traffic clip processed **90 frames** and recorded **12 line crossings**. This is not a real traffic count benchmark.

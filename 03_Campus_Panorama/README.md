@@ -42,8 +42,10 @@ Requires substantial overlap and mostly rotational camera movement. Parallax, mo
 ## Demo result
 ![Project demo result](assets/demo_result.jpg)
 
-This visual is from the included sample or synthetic demonstration. It is illustrative and is not a real-world accuracy claim.
+The panorama was created from the bundled sample images. They are nature images, not photographs of the MSA campus.
 
+## Practical note
+The match and inlier counts help judge whether two images align, but a high inlier ratio alone does not guarantee that the final panorama has no visible seams or distortion.
 
 ## Sample run result
 On the included three-image sample, ORB matching reported **303/311 RANSAC inliers (97.43%)** for image 1→2 and **241/255 (94.51%)** for image 2→3. These are sample-specific match inlier ratios, not panorama accuracy.
