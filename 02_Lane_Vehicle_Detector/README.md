@@ -41,6 +41,15 @@ python main.py --input data/synthetic_lane_demo.mp4 --display
 ## Output
 The processed video is saved to `output/lane_detection.mp4` by default. Detected lane markings are displayed in green.
 
+### Real-road sample
+A road video from another GitHub project was used as an additional test input because the footage initially available to us was not giving reliable results with this implementation. The source video is included as `data/github_source_road_video.mp4`, and the processed result is `output/github_sample_lane_detection.mp4`.
+
+Source: [rmcqueen/Road-Line-Detection – source.mp4](https://github.com/rmcqueen/Road-Line-Detection/blob/master/source.mp4). The video is not our original recording. Check the source repository's licence/terms before redistributing the input video publicly; attribution is provided here.
+
+The supplied run processed **675 frames** at approximately **29.97 FPS** and produced the output video. This is a functional test on one sample clip, not a measured accuracy score or proof that the detector works reliably on all roads.
+
+![Lane detection on the supplied road video](assets/real_video_frame_result.jpg)
+
 
 ## My Improvements
 - Added weighted line fitting so longer Hough segments contribute more strongly to the estimated lane boundaries.
@@ -61,4 +70,4 @@ The image shows the lane-marking pipeline on the bundled synthetic road clip. It
 The temporal smoothing helps reduce flicker, but it can also make the displayed lane estimate react more slowly when the road direction changes.
 
 ## Sample run result
-The bundled synthetic road clip was processed successfully: **24 frames**. This validates the demo pipeline only; it is not a real-road lane-detection benchmark.
+The bundled synthetic road clip was processed successfully: **24 frames**. The additional GitHub road sample was processed successfully: **675 frames**. These are functional smoke tests on the included clips, not real-world accuracy benchmarks.
